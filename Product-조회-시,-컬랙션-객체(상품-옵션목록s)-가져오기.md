@@ -120,10 +120,7 @@ private void getProductOptions(Page<ProductInfoDto> products) {
 <br>
 
 ***batch_fetch_size 사용 안하면?  ⇒ N+ 1***   
-
-<br>
-
-Product 엔티티들만 조회하고 DTO로 변환할 때 ProductOption을 조회하면 각 Product마다 ProductOption을 찾는 쿼리가 발생하므로 조심해야한다!
+- Product 엔티티들만 조회하고 DTO로 변환할 때 ProductOption을 조회하면 각 Product마다 ProductOption을 찾는 쿼리가 발생하므로 조심해야한다!
 
 ```java
 // 방법 2 엔티티로 조회하고 DTO로 변환 
