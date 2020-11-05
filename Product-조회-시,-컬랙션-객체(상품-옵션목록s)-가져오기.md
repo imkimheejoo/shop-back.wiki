@@ -62,8 +62,8 @@ select new pakage구조.DTO이름(p.id, p.title, p.price, p.options, p.imageUrl)
 
 ## 해결 방법 1.
 
-1. Product를 먼저 조회하고 *~~(ManyToOne 관계가 있으면 fetch join 했을텐데 없..)~~*
-2. Product들의 id를 담은 List를 만들고 (stream 사용)
+1. ProductInfoDto를 먼저 조회하고 *~~(ManyToOne 관계가 있으면 fetch join 했을텐데 없..)~~*
+2. ProductInfoDto들의 id만 담은 List를 만들고 (stream 사용)
 3. 이 리스트를 쿼리문의 in 절에 넣어서 상품옵션 이름들을 가져온 다음,
 4. productId 를 기준으로 Grouping 해서 
 5. productId에 해당하는 product에 options들을 넣으면 끝!
